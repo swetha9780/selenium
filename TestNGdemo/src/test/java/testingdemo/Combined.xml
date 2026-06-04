@@ -1,0 +1,9 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Combined TestNG Suite">
+    <test name="Annotation and Google Tests">
+        <classes>
+            <class name="testingdemo.GoogleTest"/>
+            <class name="testingdemo.AnnotationDemo"/>
+        </classes>
+    </test>
+</suite>

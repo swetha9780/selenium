@@ -1,0 +1,19 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >
+<suite name="IshaHomes Suite">
+    <listeners>
+        <listener class-name="tests.ExtentReportManager" />
+    </listeners>
+
+    <test thread-count="5" name="Test">
+        <classes>
+            <class name="tests.ExtentReportManager"/>
+        </classes>
+    </test>
+    <test name="Functional Tests">
+        <classes>
+            <class name="tests.completedprojects"/>
+            <class name="tests.ContactPageTest"/>
+            <class name="tests.Enquirypage"/>
+        </classes>
+    </test>
+</suite>
